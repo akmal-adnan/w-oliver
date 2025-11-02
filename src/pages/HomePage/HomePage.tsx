@@ -7,7 +7,7 @@ const HomePage = () => {
   return (
     <div className={styles.container}>
       <div className={styles.content}>
-        <h1 className={styles.title}>Welcome, our distinguish guest</h1>
+        <h1 className={styles.title}>Welcome, our distinguished guest</h1>
         <p className={styles.subtitle}>
           Explore our global presence and data insights
         </p>
